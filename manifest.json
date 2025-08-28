@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "KF Blocker",
+  "version": "1.0",
+  "description": "Blocks unethical sites in the Coyote Federation.",
+  "permissions": ["declarativeNetRequest"],
+  "host_permissions": ["*://*/*"],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html", "blocked.css", "icons/icon48.png"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "icons": { "48": "icons/icon48.png" }
+}
